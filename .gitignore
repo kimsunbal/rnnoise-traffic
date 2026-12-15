@@ -1,0 +1,14 @@
+/tmp/
+.env
+/build/
+/data
+__pycache__/
+*.pyc
+/.venv/
+/work/
+/docs/tex/build/
+# AI Hub 배포 도구: 재배포 조건이 없어 저장소에 넣지 않는다(README 의 받는 방법 참고)
+/tools/aihub/aihubshell
+# 내부 보고서·이전 비교 결과는 공개 저장소에 넣지 않는다
+/docs/
+/results/archive/

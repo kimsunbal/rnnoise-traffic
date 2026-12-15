@@ -1,0 +1,6 @@
+[submodule "third_party/rnnoise"]
+	path = third_party/rnnoise
+	url = https://github.com/xiph/rnnoise.git
+[submodule "third_party/FireRedVAD"]
+	path = third_party/FireRedVAD
+	url = https://github.com/FireRedTeam/FireRedVAD.git
